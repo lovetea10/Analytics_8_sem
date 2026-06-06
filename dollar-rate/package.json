@@ -1,0 +1,26 @@
+{
+  "name": "usd-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+  "dev": "cross-env NODE_OPTIONS=--experimental-sqlite next dev",
+  "build": "cross-env NODE_OPTIONS=--experimental-sqlite next build",
+  "start": "cross-env NODE_OPTIONS=--experimental-sqlite next start"
+},
+  "dependencies": {
+    "chart.js": "^4.4.2",
+    "chartjs-adapter-date-fns": "^3.0.0",
+    "date-fns": "^3.6.0",
+    "iconv-lite": "^0.6.3",
+    "next": "^15.3.2",
+    "react": "^18",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  }
+}
